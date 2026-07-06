@@ -1,0 +1,15 @@
+{
+    "java.home": "C:\\Users\\Windows pc\\AppData\\Roaming\\Code\\User\\globalStorage\\pleiades.java-extension-pack-jdk\\java\\25",
+    "java.jdt.ls.java.home": "C:\\Users\\Windows pc\\AppData\\Roaming\\Code\\User\\globalStorage\\pleiades.java-extension-pack-jdk\\java\\25",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-25",
+            "path": "C:\\Users\\Windows pc\\AppData\\Roaming\\Code\\User\\globalStorage\\pleiades.java-extension-pack-jdk\\java\\25",
+            "default": true
+        }
+    ],
+    "code-runner.executorMap": {
+        "java": "\"C:\\Users\\Windows pc\\AppData\\Roaming\\Code\\User\\globalStorage\\pleiades.java-extension-pack-jdk\\java\\25\\bin\\javac.exe\" $fileName && \"C:\\Users\\Windows pc\\AppData\\Roaming\\Code\\User\\globalStorage\\pleiades.java-extension-pack-jdk\\java\\25\\bin\\java.exe\" $fileNameWithoutExt"
+    },
+    "code-runner.runInTerminal": true
+}

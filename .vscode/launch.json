@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run LinkedList.main()",
+            "request": "launch",
+            "mainClass": "LinkedList",
+            "projectName": "AADS-7th-sem",
+            "preLaunchTask": "javac: build workspace"
+        }
+    ]
+}
